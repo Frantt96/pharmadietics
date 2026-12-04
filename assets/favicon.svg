@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PharmaDietics">
+  <rect width="64" height="64" rx="14" fill="#f7f4ec"/>
+  <path d="M18 45V18h15.5c7.2 0 11.5 3.8 11.5 10s-4.3 10.2-11.5 10.2H26V45h-8Zm8-13.6h7c2.8 0 4.3-1.2 4.3-3.4 0-2.1-1.5-3.3-4.3-3.3h-7v6.7Z" fill="#123129"/>
+  <circle cx="46" cy="45" r="5" fill="#b56843"/>
+</svg>
